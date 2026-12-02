@@ -4,7 +4,7 @@
 - Spam
 - Ham (Legitimate emails)
 
-##Dataset:
+## Dataset:
 https://www.kaggle.com/datasets/venky73/spam-mails-dataset?resource=download
 
 ## Technologies Used
