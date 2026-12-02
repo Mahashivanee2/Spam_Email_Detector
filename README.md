@@ -1,4 +1,6 @@
 # Spam_Email_Detector
+An NLP-based spam email classification project
+using TF-IDF and machine learning algorithms.
 
 ## This project classifies emails into two categories:
 - Spam
